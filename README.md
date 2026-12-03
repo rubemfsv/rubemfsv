@@ -7,7 +7,6 @@
 👨‍💻 Software Engineer @ [Wellhub](https://wellhub.com/) <br>
 💻 React.js, React Native, Angular, Ruby on Rails, NodeJS, Typescript <br>
 :heart: Clean Architecture and Clean Code <br>
-⚡ Agile and Scrum <br> 
 📱 Module Federation and Microfrontend Enthusiast <br>
 🇪🇸 Spain | 🌎 World <br>
 
